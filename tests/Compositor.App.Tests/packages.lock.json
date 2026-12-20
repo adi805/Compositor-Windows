@@ -4,11 +4,11 @@
     "net8.0": {
       "Avalonia.Headless.XUnit": {
         "type": "Direct",
-        "requested": "[11.3.23, )",
-        "resolved": "11.3.23",
-        "contentHash": "iEE/h/5NHJbeZMrNR5dkEX4OeGdPedJt3pexIbZiN8PKtMufZbU8ohZhoZ8qfXQDZ32aLOZ+9oPn42BPerJ4Ew==",
+        "requested": "[11.3.24, )",
+        "resolved": "11.3.24",
+        "contentHash": "bdS1KC2Ty2tOLokU7WIH94D5ua5QMVnJGZo2ueMxsyP1K7M3erQd4gtcDbEUEbK9SqX/CPahs4mxgO3oDJODPg==",
         "dependencies": {
-          "Avalonia.Headless": "11.3.23",
+          "Avalonia.Headless": "11.3.24",
           "xunit.core": "2.4.0"
         }
       },
@@ -23,12 +23,12 @@
       },
       "Microsoft.NET.Test.Sdk": {
         "type": "Direct",
-        "requested": "[18.12.0, )",
-        "resolved": "18.12.0",
-        "contentHash": "MdVkskM2ZCKSlNts5DIbz9MZidX7SwcXKBoBqY4XT91b30hAwC8PkjWbdGKRak6BKAD1BQqaZnh/SD0AJGoDCQ==",
+        "requested": "[18.13.0, )",
+        "resolved": "18.13.0",
+        "contentHash": "YuUKyZeUpli+YIYAHEEp4G4LzAAL5YtiQtIk6ZugaGIq0T1VHC/kMlu/gCsP3+bIPR9nGy9tRCyLrcx3BhR/hQ==",
         "dependencies": {
-          "Microsoft.CodeCoverage": "18.12.0",
-          "Microsoft.TestPlatform.TestHost": "18.12.0"
+          "Microsoft.CodeCoverage": "18.13.0",
+          "Microsoft.TestPlatform.TestHost": "18.13.0"
         }
       },
       "xunit": {
@@ -44,17 +44,17 @@
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
-        "requested": "[4.0.1, )",
-        "resolved": "4.0.1",
-        "contentHash": "8CoAaZkniVekR1ycJyxn+hOz+6ZQCDPcoIsIs6ujd4WyFcBMlxGNU15Qb8Uxd4iO4UmOuETb0M6vzBbwX/mfLA=="
+        "requested": "[4.0.2, )",
+        "resolved": "4.0.2",
+        "contentHash": "zRaPcOvd5MTEJlYqRVf4J3zgr2yNL/QDUV13hNJAumjHOwEXvAnSBqSoWTkILdFXbWyQ+VJki7eTWoLJwv5AhQ=="
       },
       "Avalonia": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "w0V1UbDrb3IYLjE7hEztnsM3QQBf7kXrYSqDUHbW9PRz/kgu9sfrUcRjX/q09hneH8y5K/zUoXZqaO76VKEuvw==",
+        "resolved": "11.3.24",
+        "contentHash": "boKW5DTnRG8DYPnLdFrV45GKo75cV0TFPbNGxAuqN1duvdoxkXQdkpiZ1M4HuzJbo64j8l8YShlfbivjK1tF7A==",
         "dependencies": {
           "Avalonia.BuildServices": "11.3.2",
-          "Avalonia.Remote.Protocol": "11.3.23",
+          "Avalonia.Remote.Protocol": "11.3.24",
           "MicroCom.Runtime": "0.11.0"
         }
       },
@@ -70,61 +70,61 @@
       },
       "Avalonia.Controls.ColorPicker": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "jmWC3uogt2GDaMWtggVOXxPZcXImrZYfb72qtYWKlPrSmJPlOO/PjziAk1Mmw8ov6/GuQgTkyd3Lyhij1/TD3A==",
+        "resolved": "11.3.24",
+        "contentHash": "tOt1QAWgL6y8S8+/4lf62TYa3/P7bM8QzMIWjh7Q+fpQaOsUUxJc2Osbz7rlfIDsVuiI3iSvK+Vq++bTb5BzVA==",
         "dependencies": {
-          "Avalonia": "11.3.23",
-          "Avalonia.Remote.Protocol": "11.3.23"
+          "Avalonia": "11.3.24",
+          "Avalonia.Remote.Protocol": "11.3.24"
         }
       },
       "Avalonia.Desktop": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "BKj3ZZYhIn0NoqBgNc4vWrTQxdVjhWoQC8aMJH5nrPiBrMD6dFxXjkY92iTtTsSKXKogQbh9xPIFSDgrHwnN+g==",
+        "resolved": "11.3.24",
+        "contentHash": "JYrHdEcG4kiuT38c4dT4TiFeZ/UggJGD5n+iQXMLn9eLY3ioCuT0Okv8FOYvK94HizcZ999BGcbsSDTiu7E2Ng==",
         "dependencies": {
-          "Avalonia": "11.3.23",
-          "Avalonia.Native": "11.3.23",
-          "Avalonia.Skia": "11.3.23",
-          "Avalonia.Win32": "11.3.23",
-          "Avalonia.X11": "11.3.23"
+          "Avalonia": "11.3.24",
+          "Avalonia.Native": "11.3.24",
+          "Avalonia.Skia": "11.3.24",
+          "Avalonia.Win32": "11.3.24",
+          "Avalonia.X11": "11.3.24"
         }
       },
       "Avalonia.FreeDesktop": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "i+9SCubKNltFD7ZPXgd7OFyqBNaUr5IOUtEdNY7dNaWTPF2+b3vPwSbFrLXnyU/sbgdv/f05fQwPimJ3Ot/QzQ==",
+        "resolved": "11.3.24",
+        "contentHash": "O03J7Hb/RBZaLmJlteB9KOfYYeIV3oKEOJSzNKn4M5QPvGoeCv13GG7c8JzNU5Jj14SLg/ihY8G7dQ8I4qN2Tg==",
         "dependencies": {
-          "Avalonia": "11.3.23",
+          "Avalonia": "11.3.24",
           "Tmds.DBus.Protocol": "0.21.3"
         }
       },
       "Avalonia.Headless": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "DBqba4aBLQsWB1GuXPbiAmdpclRRqBfNvmIU+dQwGreOxjHCdgxq8uLQO4xrCkKqpJ8JhYIsUEZVLPHli1vTuQ==",
+        "resolved": "11.3.24",
+        "contentHash": "C/ermW/2d20daKgMDEDFyW+mXEnPuUfTaLwfQ4q4gbjuhjHR6e35Ccu2Kn56jprZ0PoM9M1mWpsGPoXGSuSpoA==",
         "dependencies": {
-          "Avalonia": "11.3.23"
+          "Avalonia": "11.3.24"
         }
       },
       "Avalonia.Native": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "uHEEu7MekVHKpPAZF5t7LVZxQTjkhFeB6HxZ4acYGKhri2iUNlH0FoKjWz4V+YMhJ+mEid1ytReVM29XxKPpwg==",
+        "resolved": "11.3.24",
+        "contentHash": "qZDaiHhNkorN++auWFsPMPJS8PSzbEpywx0F6ssy63f1BZ0VQiZqL91lbSSZFeujFHhsBWogOqDB+ONPA4dQTQ==",
         "dependencies": {
-          "Avalonia": "11.3.23"
+          "Avalonia": "11.3.24"
         }
       },
       "Avalonia.Remote.Protocol": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "XISBABqYGt6NVBFPCPlz/+FWiNADz1+f33e1yWk5Q/yMVMXVcnluSKy9XHIkEgSHMaY/fI2oo4l3MYYYzQHr5A=="
+        "resolved": "11.3.24",
+        "contentHash": "jN3P8fskcH+UJaun35Zt/ac5RJJEAaC9bfHHzlSOw2PybqkyKyLtb1bdEH5eKwq+gG3AsIZ72OlwuymNTtll1w=="
       },
       "Avalonia.Skia": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "ixxBSB4nijGgA6zPui7kgSj+4HBh0zn3HrlhTLpiG8AaPXJ4j2XfNSKcgLYSvAlDeKs6RhSz6LfTTSzZOYXUEQ==",
+        "resolved": "11.3.24",
+        "contentHash": "4C5FuxCXpCkNApkfvJfnNcC1/7cuAT9q5RQS/7kA8lFxGMGN+qAW29yM9sRjzYpj/2SJA92S7+vQsD9DM2drkg==",
         "dependencies": {
-          "Avalonia": "11.3.23",
+          "Avalonia": "11.3.24",
           "HarfBuzzSharp": "8.3.1.1",
           "HarfBuzzSharp.NativeAssets.Linux": "8.3.1.1",
           "HarfBuzzSharp.NativeAssets.WebAssembly": "8.3.1.1",
@@ -135,29 +135,29 @@
       },
       "Avalonia.Themes.Fluent": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "abC9hLHFR/LIPpPl8ffitpfDjvJRTyZ785kyAoaPVj/LOuQZjwZSO0NLqigONUldwMBgW40wFUhkPYzAo17VjQ==",
+        "resolved": "11.3.24",
+        "contentHash": "F+ASwEBY+DicfslPsb0jDNa4zHR3giDyj7XgZu15SQWMNOq8diL06FzZaplIOxQdyIEQMfMTZKEELwQaf4S87g==",
         "dependencies": {
-          "Avalonia": "11.3.23"
+          "Avalonia": "11.3.24"
         }
       },
       "Avalonia.Win32": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "9WWnlvWVDYkqTNq0hDab6i/IkcnimBUgQAQtCN7KC09OU5SpJtjwf7f8d6MxmWcrf3PaS3TAq1ofUHhrfU6j+g==",
+        "resolved": "11.3.24",
+        "contentHash": "Jx4Dw9y3UUnW2hexJxlkCMZbCRGoqdELEi3eDx/oydt8bePWgVyd5ZZNu3FTerbVA/vzZB8RvUK9pa9CnJRkNA==",
         "dependencies": {
-          "Avalonia": "11.3.23",
+          "Avalonia": "11.3.24",
           "Avalonia.Angle.Windows.Natives": "2.1.25547.20250602"
         }
       },
       "Avalonia.X11": {
         "type": "Transitive",
-        "resolved": "11.3.23",
-        "contentHash": "Dorc24P1RWmeZEJbQxX1QIhzF74YFKu99Pr//i7u4Bs7fdwE9HPuACnQcKrcn0VR2AbCeZrEsvwAZ6g3i6ql7g==",
+        "resolved": "11.3.24",
+        "contentHash": "9DSWl6u0g+iMxwi1v5+F0qaxagke0RMm4MKuPBKX2l7Ub8yXbUQU2aXPyXQlXBZb/p6hXeaWmrxI/iWhf2G43g==",
         "dependencies": {
-          "Avalonia": "11.3.23",
-          "Avalonia.FreeDesktop": "11.3.23",
-          "Avalonia.Skia": "11.3.23"
+          "Avalonia": "11.3.24",
+          "Avalonia.FreeDesktop": "11.3.24",
+          "Avalonia.Skia": "11.3.24"
         }
       },
       "HarfBuzzSharp": {
@@ -196,8 +196,8 @@
       },
       "Microsoft.CodeCoverage": {
         "type": "Transitive",
-        "resolved": "18.12.0",
-        "contentHash": "OhOPSaCAQhBJgXF1OrX0uK3eTkwZ1XnM44iGLZplYgKrmgKzQUdv9xtGGaE568RuQ738TlrTJ3pm9aWL5FH7iw=="
+        "resolved": "18.13.0",
+        "contentHash": "O8AU4DCcO3P0PTkdW5lmXLwvYhF0Kv9EyDZTmNRxhlZuRUEcZxVlvOIlASW9zSMiQT6UPgsqdKFqo+pcKIMRfg=="
       },
       "Microsoft.ML.OnnxRuntime.Managed": {
         "type": "Transitive",
@@ -210,15 +210,15 @@
       },
       "Microsoft.TestPlatform.ObjectModel": {
         "type": "Transitive",
-        "resolved": "18.12.0",
-        "contentHash": "ilT2o4v/c1joLgsfzS4dYQ71bWAy/RsA6fBY7f5OEUpUsUhwIzoliGeXdS3yctWuy4NZyuSVlO7dPX4ed7R06A=="
+        "resolved": "18.13.0",
+        "contentHash": "frrT68FSqHP+wHDF6AoOflZwmfCstO2psxu6qhvY3K4F5ewvf02OrQ+Yy25kBQGy4SPQ/d24kVOZxy9i/9/NtQ=="
       },
       "Microsoft.TestPlatform.TestHost": {
         "type": "Transitive",
-        "resolved": "18.12.0",
-        "contentHash": "WTT912JUqmFa2BkCeXPkMCUpbYOqsbeRfRJdhaIQROx49iokgnGPAlKvXmHWKC9nJwWrHwSQfR+k+Qn7NCxfzw==",
+        "resolved": "18.13.0",
+        "contentHash": "XvZpGSw5K8plUz7/FtT9VBb3BKuIr7bvJDLch7ADaG1wuQD4B309zC1sFulSbfYyYXKG9MLqM9ZgL1ForYorAw==",
         "dependencies": {
-          "Microsoft.TestPlatform.ObjectModel": "18.12.0"
+          "Microsoft.TestPlatform.ObjectModel": "18.13.0"
         }
       },
       "SkiaSharp": {
@@ -319,10 +319,10 @@
       "compositor.app": {
         "type": "Project",
         "dependencies": {
-          "Avalonia": "[11.3.23, )",
-          "Avalonia.Controls.ColorPicker": "[11.3.23, )",
-          "Avalonia.Desktop": "[11.3.23, )",
-          "Avalonia.Themes.Fluent": "[11.3.23, )",
+          "Avalonia": "[11.3.24, )",
+          "Avalonia.Controls.ColorPicker": "[11.3.24, )",
+          "Avalonia.Desktop": "[11.3.24, )",
+          "Avalonia.Themes.Fluent": "[11.3.24, )",
           "Compositor.Core": "[0.3.0, )"
         }
       },
